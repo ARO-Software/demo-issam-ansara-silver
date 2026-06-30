@@ -1,0 +1,20 @@
+{
+  "id": "ChIJaQpmHgyhHBURthbAp_pYvCk",
+  "name": "Issam Ansara Silver & Watches",
+  "arabic_name": "مجوهرات عصام عنصرة للفضة والساعات",
+  "slug": "issam-ansara-silver",
+  "whatsapp": "962791432555",
+  "phone": "+962 7 9143 2555",
+  "category": "jewelry store",
+  "silver": true,
+  "address": "Farah complex, Al Hamra 15, Amman, Jordan",
+  "rating": 4.9,
+  "reviews": 80,
+  "maps_url": "https://maps.google.com/?cid=3007376484756100790&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "lat": 31.956382700000002,
+  "lng": 35.866926899999996,
+  "map_embed": "https://maps.google.com/maps?q=31.956382700000002,35.866926899999996&z=17&hl=ar&output=embed",
+  "n_photos": 5,
+  "repo": "demo-issam-ansara-silver",
+  "demo_url": "https://aro-software.github.io/demo-issam-ansara-silver/"
+}
